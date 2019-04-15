@@ -1,10 +1,6 @@
 This page explains how to release a version of selFIe.
 
-Tag a version:
-```
-git checkout master
-git tag -a '1.0.3' -m "new version"
-```
+Firstly, draft a new release to set a tag.
 
 Generate a clean source tarball:
 
